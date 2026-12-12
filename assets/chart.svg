@@ -442,5 +442,6 @@
     <rect x="846" y="123" width="12" height="12" rx="3" fill="#2EE66B" stroke="#52F287" stroke-width="0.7" filter="url(#cellGlow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.2s" begin="1.05s" repeatCount="indefinite"/></rect>
     <rect x="846" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="846" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
+    <rect x="846" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
   </g>
 </svg>
