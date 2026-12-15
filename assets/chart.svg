@@ -437,5 +437,6 @@
     <rect x="831" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="846" y="78" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="846" y="93" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
+    <rect x="846" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
   </g>
 </svg>
