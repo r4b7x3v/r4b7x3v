@@ -52,18 +52,18 @@
     <text x="870" y="37" text-anchor="end" class="ui-font" font-size="10.5" font-weight="500" fill="#6D7584">More</text>
   </g>
   <g>
-    <text x="96" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jan</text>
-    <text x="171" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Feb</text>
-    <text x="231" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Mar</text>
-    <text x="291" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Apr</text>
-    <text x="351" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">May</text>
-    <text x="426" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jun</text>
-    <text x="486" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jul</text>
-    <text x="546" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Aug</text>
-    <text x="621" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Sep</text>
-    <text x="681" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Oct</text>
-    <text x="756" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Nov</text>
-    <text x="816" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Dec</text>
+    <text x="81" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jan</text>
+    <text x="156" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Feb</text>
+    <text x="216" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Mar</text>
+    <text x="276" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Apr</text>
+    <text x="336" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">May</text>
+    <text x="411" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jun</text>
+    <text x="471" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jul</text>
+    <text x="531" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Aug</text>
+    <text x="606" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Sep</text>
+    <text x="666" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Oct</text>
+    <text x="741" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Nov</text>
+    <text x="801" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Dec</text>
   </g>
   <g class="ui-font" font-size="9.5" font-weight="500" fill="#5A6170">
     <text x="30" y="102.5">Mon</text>
@@ -403,14 +403,14 @@
     <rect x="771" y="78" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="771" y="93" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="771" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="771" y="123" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
+    <rect x="771" y="123" width="12" height="12" rx="3" fill="#16793D" stroke="#1E964D" stroke-width="0.7"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.2s" begin="1.75s" repeatCount="indefinite"/></rect>
     <rect x="771" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="771" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="771" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="786" y="78" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="786" y="93" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="786" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="786" y="123" width="12" height="12" rx="3" fill="#16793D" stroke="#1E964D" stroke-width="0.7"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.2s" begin="2.10s" repeatCount="indefinite"/></rect>
+    <rect x="786" y="123" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="786" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="786" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="786" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
@@ -424,23 +424,17 @@
     <rect x="816" y="78" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="816" y="93" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="816" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="816" y="123" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
+    <rect x="816" y="123" width="12" height="12" rx="3" fill="#2EE66B" stroke="#52F287" stroke-width="0.7" filter="url(#cellGlow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.2s" begin="0.35s" repeatCount="indefinite"/></rect>
     <rect x="816" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="816" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="816" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="831" y="78" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="831" y="93" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="831" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="831" y="123" width="12" height="12" rx="3" fill="#2EE66B" stroke="#52F287" stroke-width="0.7" filter="url(#cellGlow)"><animate attributeName="opacity" values="0.82;1;0.82" dur="3.2s" begin="0.70s" repeatCount="indefinite"/></rect>
+    <rect x="831" y="123" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="831" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="831" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="831" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="846" y="78" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="846" y="93" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="846" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="846" y="123" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="846" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="846" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
-    <rect x="846" y="168" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
   </g>
 </svg>
