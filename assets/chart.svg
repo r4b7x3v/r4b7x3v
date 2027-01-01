@@ -64,6 +64,7 @@
     <text x="651" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Oct</text>
     <text x="726" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Nov</text>
     <text x="786" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Dec</text>
+    <text x="846" y="66" class="ui-font" font-size="10" font-weight="500" fill="#6D7584">Jan</text>
   </g>
   <g class="ui-font" font-size="9.5" font-weight="500" fill="#5A6170">
     <text x="30" y="102.5">Mon</text>
@@ -440,5 +441,6 @@
     <rect x="846" y="108" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="846" y="123" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
     <rect x="846" y="138" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
+    <rect x="846" y="153" width="12" height="12" rx="3" fill="#111318" stroke="#1B1F27" stroke-width="0.6"/>
   </g>
 </svg>
